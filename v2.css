@@ -1,0 +1,81 @@
+/* Apurbo-Sarker — Futuristic UI layer v2.0
+   Progressive visual enhancement. Existing content and page-specific layouts are preserved. */
+:root {
+  color-scheme: dark;
+  --future-bg: #070b14;
+  --future-surface: rgba(17, 25, 42, .78);
+  --future-surface-strong: #111a2c;
+  --future-text: #edf4ff;
+  --future-muted: #a8b6cc;
+  --future-line: rgba(148, 173, 211, .2);
+  --future-cyan: #56e5ff;
+  --future-violet: #a78bfa;
+  --future-glow: 0 18px 55px rgba(0, 0, 0, .28);
+}
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  background-color: var(--future-bg);
+  color: var(--future-text);
+  accent-color: var(--future-cyan);
+  text-rendering: optimizeLegibility;
+}
+body::selection, body *::selection { background: rgba(86,229,255,.28); color: #fff; }
+a { transition: color .22s ease, background-color .22s ease, border-color .22s ease, transform .22s ease; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--future-cyan);
+  outline-offset: 4px;
+}
+img { max-width: 100%; }
+button, .btn, input, textarea, select {
+  border-radius: 12px;
+}
+button, .btn {
+  transition: transform .22s ease, box-shadow .22s ease, filter .22s ease;
+}
+button:hover, .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+section, header, footer { scroll-margin-top: 5rem; }
+.section-heading h1, h1, h2, h3 {
+  text-wrap: balance;
+}
+.section-heading h1 {
+  letter-spacing: -.035em;
+  background: linear-gradient(100deg, var(--future-text), var(--future-cyan), var(--future-violet));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.navbar, nav.navbar {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.navbar a, nav a { text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.navbar a:hover, nav a:hover { color: var(--future-cyan); }
+.service-box, .blog-post, .fact-box, .skill, .founder-box, .order-project-container,
+.about-skills-container, .card, article, .project-card {
+  border: 1px solid var(--future-line);
+  box-shadow: var(--future-glow);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.service-box:hover, .blog-post:hover, .fact-box:hover, .skill:hover, article:hover, .project-card:hover {
+  border-color: rgba(86,229,255,.55);
+  box-shadow: 0 18px 55px rgba(30, 190, 230, .12);
+}
+input, textarea, select {
+  max-width: 100%;
+}
+@media (max-width: 768px) {
+  html { scroll-padding-top: 4rem; }
+  img { height: auto; }
+  .navbar, nav.navbar { max-width: 100%; }
+  .section-heading { padding-inline: 1rem; }
+  .service-box, .blog-post, .fact-box, .skill { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
