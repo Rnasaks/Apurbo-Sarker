@@ -84,7 +84,7 @@
     width: 100%;
     height: 100vh;
     overflow: hidden;
-    background: url('images/home/3.png') no-repeat center/cover;
+    background: url('project/home-bg.jpg') no-repeat center/cover;
   }
 
    .stars {
@@ -341,8 +341,6 @@
     color: var(--white-clr);
   }
  
-  @import url('https://fonts.googleapis.com/css?family=Lato');
-
   .top {
     position: absolute;
     top: 80px; /* Adjust the top position as needed */
@@ -1773,4 +1771,537 @@ section.contact:hover {
     to {
         width: 100%;
     }
+}
+
+/* Refreshed responsive design */
+:root {
+  --primary-clr: #4f46e5;
+  --white-grey-clr: #f5f7fb;
+  --black-clr: #172033;
+  --black-grey-clr: #667085;
+  --content-width: 1180px;
+}
+
+body {
+  color: var(--black-clr);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+.navbar .logo {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #fbbf24;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1000;
+  padding: 10px 16px;
+  color: #fff;
+  background: #172033;
+  border-radius: 8px;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.home {
+  min-height: 680px;
+  height: 100svh;
+  background:
+    linear-gradient(115deg, rgba(10, 17, 35, .9), rgba(20, 28, 54, .62)),
+    url("project/home-bg.jpg") center / cover no-repeat;
+}
+
+.home .home-overlay {
+  background: linear-gradient(180deg, rgba(8, 13, 27, .14), rgba(8, 13, 27, .52));
+}
+
+.home .navbar {
+  height: 82px;
+  padding-inline: max(5%, calc((100% - var(--content-width)) / 2));
+  background: rgba(13, 19, 37, .82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.home.active .navbar {
+  background: rgba(13, 19, 37, .96);
+}
+
+.navbar .logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.home .navbar .logo {
+  color: #fff;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: .04em;
+}
+
+.navbar .logo span,
+.navbar .logo:hover span {
+  color: #a5b4fc !important;
+}
+
+.home .navbar .navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .navbar-links li {
+  margin: 0;
+}
+
+.navbar .navbar-links li a {
+  color: rgba(255, 255, 255, .86);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.navbar .navbar-links li a:hover,
+.navbar .navbar-links li a:focus-visible {
+  color: #c7d2fe;
+}
+
+.dropdown-toggle {
+  width: 9px;
+  height: 9px;
+  margin-left: 6px;
+  padding: 0;
+  border: 0;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  background: transparent;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.dropdown-menu {
+  top: calc(100% + 10px);
+  min-width: 140px;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 12px;
+  background: #172033;
+}
+
+.dropdown-menu li a {
+  color: #fff !important;
+}
+
+.home .navbar .menu-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.home .home-banner {
+  min-height: 100svh;
+  height: auto;
+  padding: 130px 8% 80px;
+}
+
+.top {
+  position: relative;
+  top: auto;
+  width: min(900px, 100%);
+  color: #c7d2fe;
+  font-size: clamp(16px, 2vw, 21px);
+}
+
+.top h2:first-child {
+  margin-bottom: 16px;
+  color: #c7d2fe;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+#demo {
+  margin-bottom: 12px;
+  border: 0;
+  color: #fff;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: clamp(48px, 8vw, 88px);
+  font-weight: 800;
+  letter-spacing: -.055em;
+  line-height: 1.12;
+  cursor: default;
+}
+
+.line3 {
+  min-height: 1.5em;
+  margin: 0 0 18px;
+  font-size: clamp(22px, 3.8vw, 42px);
+  font-weight: 700;
+}
+
+.non-flicker,
+.flicker {
+  color: #e0e7ff;
+  font-size: inherit;
+}
+
+.flicker {
+  color: #a5b4fc;
+  animation: none;
+}
+
+.home .home-banner h3 {
+  max-width: 620px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, .8);
+  font-size: clamp(15px, 1.8vw, 18px);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.home .home-banner .social-media-links {
+  top: 28px;
+}
+
+.home .home-banner .social-media-links a {
+  margin-inline: 5px;
+}
+
+.home .home-banner .social-media-links a i {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .1);
+  backdrop-filter: blur(8px);
+}
+
+.home .home-banner .social-media-links a:hover i {
+  color: #fff;
+  background: var(--primary-clr);
+  transform: translateY(-3px);
+}
+
+section.about,
+section.services,
+section.blog,
+section.contact {
+  padding-block: 96px;
+}
+
+section.about {
+  padding-top: 140px;
+  background: #fff;
+}
+
+.about .about-photo {
+  width: 176px;
+  height: 176px;
+  border: 6px solid #fff;
+  box-shadow: 0 16px 42px rgba(23, 32, 51, .16);
+}
+
+.section-heading h1,
+.services .section-heading h1 {
+  color: var(--black-clr);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+
+.section-heading h1::before {
+  width: 64px;
+  height: 3px;
+  background: #c7d2fe;
+}
+
+.section-heading h1::after {
+  width: 12px;
+  height: 12px;
+  background: var(--primary-clr);
+}
+
+.about .about-contents-wrapper {
+  max-width: var(--content-width);
+  margin-inline: auto;
+}
+
+.about-description .about-col-1 h2,
+.about-description .about-col-2 .fact-desc h2 {
+  color: var(--black-clr);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 800;
+}
+
+.about-description .about-col-1 p,
+.service-box p,
+.blog-post p {
+  color: var(--black-grey-clr);
+  line-height: 1.8;
+}
+
+.btn-box .btn,
+.btn-box .d-CV {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--primary-clr);
+  border-radius: 999px;
+  background: var(--primary-clr);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.btn-box .d-CV {
+  background: transparent;
+  color: var(--primary-clr);
+}
+
+.btn-box .btn:hover,
+.btn-box .d-CV:hover {
+  box-shadow: 0 10px 24px rgba(79, 70, 229, .2);
+  transform: translateY(-2px);
+}
+
+.fact-box,
+.service-box,
+.blog-post {
+  border: 1px solid #e8ebf3;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(23, 32, 51, .05);
+}
+
+.about-col-2 .fact-box:hover,
+.services .services-contents .service-box:hover,
+.blog-contents .blog-post:hover {
+  box-shadow: 0 20px 46px rgba(23, 32, 51, .11);
+  transform: translateY(-5px);
+}
+
+.founder-section {
+  padding: 48px 6%;
+  background: #f5f7fb;
+}
+
+.founder-box {
+  max-width: 900px;
+  margin-inline: auto;
+  border: 1px solid #e8ebf3;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 16px 42px rgba(23, 32, 51, .07);
+}
+
+.services {
+  background: #f5f7fb;
+}
+
+.services .services-contents {
+  max-width: var(--content-width);
+  margin-inline: auto;
+  gap: 24px;
+}
+
+.services .services-contents .service-box {
+  padding: 30px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.services-contents .service-box .icon-box {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  border-radius: 16px;
+  background: #eef0ff;
+  color: var(--primary-clr);
+}
+
+.services-contents .service-box h2,
+.blog-contents .blog-post h2 {
+  color: var(--black-clr);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.services-contents .service-box a,
+.blog-contents .blog-post a {
+  color: var(--primary-clr);
+  font-weight: 700;
+}
+
+.order-project {
+  padding: 80px 6%;
+  background: #171d39;
+}
+
+.order-project-container {
+  max-width: 760px;
+  margin-inline: auto;
+  color: #fff;
+  text-align: center;
+}
+
+.order-project-container h2 {
+  color: #fff;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 800;
+}
+
+.order-project-container p {
+  color: rgba(255, 255, 255, .78);
+}
+
+.blog {
+  background: #fff;
+}
+
+.blog .blog-contents {
+  max-width: var(--content-width);
+  margin-inline: auto;
+  gap: 24px;
+}
+
+.blog-contents .blog-post {
+  overflow: hidden;
+  padding-bottom: 24px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.blog-contents .blog-post > :not(img) {
+  margin-inline: 24px;
+}
+
+.blog-contents .blog-post img {
+  height: 220px;
+  object-fit: cover;
+}
+
+section.contact {
+  background: #f5f7fb;
+}
+
+.contact .contact-col-left,
+.contact .contact-form {
+  border-radius: 20px;
+  background: #fff;
+}
+
+.contact-form {
+  overflow: hidden;
+}
+
+#footer {
+  background: #12182e;
+  color: rgba(255, 255, 255, .76);
+}
+
+#footer .footer-top {
+  background: #12182e;
+}
+
+#footer h3,
+#footer h4 {
+  color: #fff;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#footer a {
+  color: #c7d2fe;
+}
+
+@media (max-width: 768px) {
+  .home {
+    min-height: 620px;
+  }
+
+  .home .navbar {
+    padding-inline: 5%;
+  }
+
+  .home .navbar .navbar-links {
+    right: -100%;
+    height: 100vh;
+    min-height: 100svh;
+    padding: 100px 24px 32px;
+    background: #12182e;
+  }
+
+  .home .navbar .navbar-links.active {
+    right: 0;
+  }
+
+  .navbar .navbar-links li a {
+    color: #fff;
+    font-size: 17px;
+  }
+
+  .dropdown-toggle {
+    color: #fff;
+  }
+
+  .dropdown-menu {
+    position: static;
+    width: auto;
+    margin-top: 8px;
+    background: #20294b;
+  }
+
+  .top {
+    top: auto;
+  }
+
+  #demo {
+    font-size: clamp(40px, 12vw, 64px) !important;
+  }
+
+  .line3 {
+    min-height: 2.8em;
+  }
+
+  section.about,
+  section.services,
+  section.blog,
+  section.contact {
+    padding-block: 68px;
+  }
+
+  section.about {
+    padding-top: 116px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
 }
